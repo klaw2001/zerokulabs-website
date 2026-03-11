@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeroKulabs | Pharmaceutical R&D</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(15, 23, 42, 0.05) 1px, transparent 0);
+            background-size: 32px 32px;
+        }
+        input:focus, textarea:focus {
+            box-shadow: none;
+            outline: none;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-teal-100 selection:text-teal-900 flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md border-b border-slate-100 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="text-lg font-semibold tracking-tighter text-slate-900 flex items-center gap-2">
+                <div class="w-6 h-6 rounded bg-teal-600 flex items-center justify-center text-white text-xs">ZK</div>
+                ZeroKulabs
+            </a>
+            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-500">
+                <a href="#about" class="hover:text-slate-900 transition-colors">About</a>
+                <a href="#services" class="hover:text-slate-900 transition-colors">Services</a>
+                <a href="#why-us" class="hover:text-slate-900 transition-colors">Why Us</a>
+                <a href="#process" class="hover:text-slate-900 transition-colors">Process</a>
+                <a href="#testimonials" class="hover:text-slate-900 transition-colors">Testimonials</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="#contact" class="hidden md:inline-flex items-center justify-center bg-slate-900 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-slate-800 transition-colors">
+                    Partner With Us
+                </a>
+                <button class="lg:hidden text-slate-500 hover:text-slate-900 transition-colors">
+                    <iconify-icon icon="solar:hamburger-menu-linear" width="24" height="24" style="stroke-width: 1.5;"></iconify-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow pt-16">
+        <!-- Hero Section -->
+        <section class="relative pt-24 pb-20 lg:pt-36 lg:pb-32 overflow-hidden">
+            <div class="absolute inset-0 hero-pattern z-0"></div>
+            <div class="absolute top-0 right-0 -mt-20 -mr-20 w-96 h-96 bg-teal-50 rounded-full blur-3xl opacity-50 z-0"></div>
+            <div class="absolute top-0 left-0 -mt-20 -ml-20 w-96 h-96 bg-slate-50 rounded-full blur-3xl opacity-50 z-0"></div>
+            
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+                <div class="max-w-3xl mx-auto text-center">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-100 text-teal-700 text-xs font-medium mb-8">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-teal-500"></span>
+                        </span>
+                        Next-Generation R&D Facility
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-slate-900 leading-tight mb-6">
+                        Driving the Future of Pharmaceutical Innovation
+                    </h1>
+                    <p class="text-md md:text-lg text-slate-500 font-normal leading-relaxed mb-10 max-w-2xl mx-auto">
+                        Leading the future of drug development. We provide rigorous research, comprehensive quality control, and scalable manufacturing support to bring life-saving compounds to market faster and safer.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                        <a href="#services" class="inline-flex items-center justify-center bg-slate-900 text-white text-sm font-medium px-6 py-3 rounded-md hover:bg-slate-800 transition-colors">
+                            Explore Our Services
+                        </a>
+                        <a href="#contact" class="inline-flex items-center justify-center bg-white text-slate-900 border border-slate-200 text-sm font-medium px-6 py-3 rounded-md hover:bg-slate-50 transition-colors">
+                            Contact the Lab
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Certifications & Compliance -->
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-24 relative z-10 border-t border-slate-100 pt-10">
+                <p class="text-xs font-medium text-slate-400 uppercase tracking-wider mb-6 text-center">Certified & Compliant Global Standards</p>
+                <div class="flex flex-wrap justify-center gap-8 md:gap-12 items-center opacity-70">
+                    <div class="flex items-center gap-2 font-semibold tracking-tight text-lg text-slate-800">
+                        <iconify-icon icon="solar:shield-check-linear" width="24" height="24" style="stroke-width: 1.5;"></iconify-icon> 
+                        FDA Registered
+                    </div>
+                    <div class="flex items-center gap-2 font-semibold tracking-tight text-lg text-slate-800">
+                        <iconify-icon icon="solar:verified-check-linear" width="24" height="24" style="stroke-width: 1.5;"></iconify-icon> 
+                        ISO 9001:2015
+                    </div>
+                    <div class="flex items-center gap-2 font-semibold tracking-tight text-lg text-slate-800">
+                        <iconify-icon icon="solar:document-medicine-linear" width="24" height="24" style="stroke-width: 1.5;"></iconify-icon> 
+                        GMP Compliant
+                    </div>
+                    <div class="flex items-center gap-2 font-semibold tracking-tight text-lg text-slate-800">
+                        <iconify-icon icon="solar:test-tube-linear" width="24" height="24" style="stroke-width: 1.5;"></iconify-icon> 
+                        cGLP Compliant
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <h2 data-aos="fade-up" class="text-3xl md:text-4xl font-semibold tracking-tight text-slate-900 mb-6">Decades of scientific excellence and unyielding precision.</h2>
+                        <p data-aos="fade-up" data-aos-delay="100" class="text-base text-slate-500 mb-6 leading-relaxed">
+                            ZeroKulabs is a cutting-edge pharmaceutical research and development laboratory dedicated to transforming complex molecular concepts into viable therapeutic solutions. With over 20 years of experience in pharmaceutical R&D, we bridge the gap between initial discovery and commercial manufacturing.
+                        </p>
+                        <p data-aos="fade-up" data-aos-delay="150" class="text-base text-slate-500 mb-8 leading-relaxed">
+                            Our commitment to quality, innovation, and strict regulatory compliance ensures that every compound we analyze, test, and develop meets the highest global standards for safety and efficacy.
+                        </p>
+
+                        <div class="grid grid-cols-2 gap-8 pt-8 border-t border-slate-200">
+                            <div data-aos="fade-up" data-aos-delay="200">
+                                <div class="text-3xl font-semibold tracking-tight text-slate-900 mb-1">20+</div>
+                                <div class="text-sm font-medium text-slate-500">Years Experience</div>
+                            </div>
+                            <div data-aos="fade-up" data-aos-delay="250">
+                                <div class="text-3xl font-semibold tracking-tight text-slate-900 mb-1">100%</div>
+                                <div class="text-sm font-medium text-slate-500">Regulatory Compliance</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-aos="fade-left" data-aos-delay="100" class="relative">
+                        <div class="aspect-square bg-slate-200 rounded-2xl overflow-hidden relative">
+                            <!-- Abstract Representation of Lab -->
+                            <div class="absolute inset-0 bg-gradient-to-tr from-slate-300 to-slate-100 flex items-center justify-center">
+                                <iconify-icon icon="solar:atom-linear" width="120" height="120" class="text-slate-400 opacity-50" style="stroke-width: 1.5;"></iconify-icon>
+                            </div>
+                            <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur border border-white/20 p-6 rounded-xl shadow-sm">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center flex-shrink-0 text-teal-600">
+                                        <iconify-icon icon="solar:target-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-sm font-semibold tracking-tight text-slate-900 mb-1">State-of-the-art Equipment</h3>
+                                        <p class="text-xs text-slate-500">Utilizing advanced spectrophotometers, HPLC, and mass spectrometry for unparalleled analytical precision.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="max-w-3xl mb-16">
+                    <h2 data-aos="fade-up" class="text-3xl md:text-4xl font-semibold tracking-tight text-slate-900 mb-4">Comprehensive laboratory services.</h2>
+                    <p data-aos="fade-up" data-aos-delay="100" class="text-base text-slate-500 leading-relaxed">From early-stage compound identification to large-scale manufacturing support, our end-to-end services are designed to accelerate your development pipeline.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Service 1 -->
+                    <div data-aos="fade-up" data-aos-delay="0" class="group p-8 rounded-2xl border border-slate-200 bg-white hover:border-teal-200 hover:shadow-sm transition-all duration-300">
+                        <div class="w-12 h-12 rounded-lg bg-slate-50 flex items-center justify-center mb-6 group-hover:bg-teal-50 transition-colors text-slate-700 group-hover:text-teal-600">
+                            <iconify-icon icon="solar:test-tube-linear" width="24" height="24" style="stroke-width: 1.5;"></iconify-icon>
+                        </div>
+                        <h3 class="text-lg font-semibold tracking-tight text-slate-900 mb-3">Research & Development</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Identifying new compounds, designing, and optimizing complex drug formulations for maximum efficacy.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div data-aos="fade-up" data-aos-delay="100" class="group p-8 rounded-2xl border border-slate-200 bg-white hover:border-teal-200 hover:shadow-sm transition-all duration-300">
+                        <div class="w-12 h-12 rounded-lg bg-slate-50 flex items-center justify-center mb-6 group-hover:bg-teal-50 transition-colors text-slate-700 group-hover:text-teal-600">
+                            <iconify-icon icon="solar:check-circle-linear" width="24" height="24" style="stroke-width: 1.5;"></iconify-icon>
+                        </div>
+                        <h3 class="text-lg font-semibold tracking-tight text-slate-900 mb-3">Quality Control (QC)</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Rigorous testing of raw materials and finished drugs (tablets, creams, injectables) for purity, consistency, and compliance.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div data-aos="fade-up" data-aos-delay="200" class="group p-8 rounded-2xl border border-slate-200 bg-white hover:border-teal-200 hover:shadow-sm transition-all duration-300">
+                        <div class="w-12 h-12 rounded-lg bg-slate-50 flex items-center justify-center mb-6 group-hover:bg-teal-50 transition-colors text-slate-700 group-hover:text-teal-600">
+                            <iconify-icon icon="solar:shield-check-linear" width="24" height="24" style="stroke-width: 1.5;"></iconify-icon>
+                        </div>
+                        <h3 class="text-lg font-semibold tracking-tight text-slate-900 mb-3">Safety & Compliance</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Conducting extensive stability studies to determine accurate shelf life and ensuring products meet strict regulatory standards.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-us" class="py-24 bg-slate-50 border-t border-slate-100">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 data-aos="fade-up" class="text-3xl md:text-4xl font-semibold tracking-tight text-slate-900 mb-4">The ZeroKulabs advantage.</h2>
+                    <p data-aos="fade-up" data-aos-delay="100" class="text-base text-slate-500 leading-relaxed">We combine world-class expertise with advanced infrastructure to provide unmatched value for our pharmaceutical partners.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+                    <!-- Point 1 -->
+                    <div data-aos="fade-up" data-aos-delay="0" class="flex flex-col">
+                        <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-teal-600 mb-4">
+                            <iconify-icon icon="solar:laptop-minimalistic-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight text-slate-900 mb-2">State-of-the-art Facilities</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Equipped with cutting-edge technology ensuring the highest degree of accuracy in every analysis.</p>
+                    </div>
+                    <!-- Point 2 -->
+                    <div data-aos="fade-up" data-aos-delay="100" class="flex flex-col">
+                        <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-teal-600 mb-4">
+                            <iconify-icon icon="solar:users-group-two-rounded-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight text-slate-900 mb-2">Expert Scientific Team</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">A dedicated team of PhD scientists and pharmaceutical experts with decades of combined experience.</p>
+                    </div>
+                    <!-- Point 3 -->
+                    <div data-aos="fade-up" data-aos-delay="200" class="flex flex-col">
+                        <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-teal-600 mb-4">
+                            <iconify-icon icon="solar:document-text-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight text-slate-900 mb-2">Rigorous Quality Standards</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">100% FDA-compliant processes and quality systems to guarantee data integrity and regulatory approval.</p>
+                    </div>
+                    <!-- Point 4 -->
+                    <div data-aos="fade-up" data-aos-delay="0" class="flex flex-col">
+                        <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-teal-600 mb-4">
+                            <iconify-icon icon="solar:stopwatch-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight text-slate-900 mb-2">Rapid Turnaround Times</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Optimized workflows that deliver fast, reliable results without ever compromising on scientific accuracy.</p>
+                    </div>
+                    <!-- Point 5 -->
+                    <div data-aos="fade-up" data-aos-delay="100" class="flex flex-col">
+                        <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-teal-600 mb-4">
+                            <iconify-icon icon="solar:settings-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight text-slate-900 mb-2">Customized Solutions</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Highly tailored R&D approaches designed specifically to meet the unique needs and scale of your project.</p>
+                    </div>
+                    <!-- Point 6 -->
+                    <div data-aos="fade-up" data-aos-delay="200" class="flex flex-col">
+                        <div class="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-teal-600 mb-4">
+                            <iconify-icon icon="solar:lock-password-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight text-slate-900 mb-2">Guaranteed Confidentiality</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Strict data protection protocols ensuring your intellectual property remains completely secure.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process / Workflow Section -->
+        <section id="process" class="py-24 bg-white border-t border-slate-100">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-16">
+                    <div class="lg:col-span-1">
+                        <h2 data-aos="fade-up" class="text-3xl md:text-4xl font-semibold tracking-tight text-slate-900 mb-4">How we work.</h2>
+                        <p data-aos="fade-up" data-aos-delay="100" class="text-base text-slate-500 leading-relaxed mb-8">
+                            A systematic, transparent approach from initial discovery to continuous manufacturing support. Our structured methodology mitigates risk and accelerates timelines.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-2">
+                        <div class="relative border-l border-slate-200 ml-4 md:ml-6 space-y-10 pb-4">
+                            <!-- Step 1 -->
+                            <div data-aos="fade-up" data-aos-delay="0" class="relative pl-8 md:pl-12">
+                                <div class="absolute -left-[21px] top-1 w-10 h-10 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-500">
+                                    <span class="text-xs font-semibold">01</span>
+                                </div>
+                                <h3 class="text-lg font-semibold tracking-tight text-slate-900 mb-1">Initial Consultation</h3>
+                                <p class="text-sm text-slate-500">Understanding client requirements, project scope, and defining key scientific milestones.</p>
+                            </div>
+                            <!-- Step 2 -->
+                            <div data-aos="fade-up" data-aos-delay="80" class="relative pl-8 md:pl-12">
+                                <div class="absolute -left-[21px] top-1 w-10 h-10 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-500">
+                                    <span class="text-xs font-semibold">02</span>
+                                </div>
+                                <h3 class="text-lg font-semibold tracking-tight text-slate-900 mb-1">Research & Analysis</h3>
+                                <p class="text-sm text-slate-500">Thorough compound identification, characterization, and optimized formulation design.</p>
+                            </div>
+                            <!-- Step 3 -->
+                            <div data-aos="fade-up" data-aos-delay="160" class="relative pl-8 md:pl-12">
+                                <div class="absolute -left-[21px] top-1 w-10 h-10 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-500">
+                                    <span class="text-xs font-semibold">03</span>
+                                </div>
+                                <h3 class="text-lg font-semibold tracking-tight text-slate-900 mb-1">Testing & Validation</h3>
+                                <p class="text-sm text-slate-500">Implementing rigorous quality control, method validation, and executing comprehensive stability studies.</p>
+                            </div>
+                            <!-- Step 4 -->
+                            <div data-aos="fade-up" data-aos-delay="240" class="relative pl-8 md:pl-12">
+                                <div class="absolute -left-[21px] top-1 w-10 h-10 rounded-full bg-white border-2 border-slate-200 flex items-center justify-center text-slate-500">
+                                    <span class="text-xs font-semibold">04</span>
+                                </div>
+                                <h3 class="text-lg font-semibold tracking-tight text-slate-900 mb-1">Compliance Review</h3>
+                                <p class="text-sm text-slate-500">Cross-referencing all analytical data to ensure absolute adherence to FDA and international regulatory standards.</p>
+                            </div>
+                            <!-- Step 5 -->
+                            <div data-aos="fade-up" data-aos-delay="320" class="relative pl-8 md:pl-12">
+                                <div class="absolute -left-[21px] top-1 w-10 h-10 rounded-full bg-teal-500 border-2 border-white shadow-sm flex items-center justify-center text-white">
+                                    <span class="text-xs font-semibold">05</span>
+                                </div>
+                                <h3 class="text-lg font-semibold tracking-tight text-slate-900 mb-1">Results & Documentation</h3>
+                                <p class="text-sm text-slate-500">Delivering comprehensive reporting, regulatory filings support, and strategic recommendations.</p>
+                            </div>
+                            <!-- Step 6 -->
+                            <div data-aos="fade-up" data-aos-delay="400" class="relative pl-8 md:pl-12">
+                                <div class="absolute -left-[21px] top-1 w-10 h-10 rounded-full bg-slate-900 border-2 border-white shadow-sm flex items-center justify-center text-white">
+                                    <iconify-icon icon="solar:check-circle-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                                </div>
+                                <h3 class="text-lg font-semibold tracking-tight text-slate-900 mb-1">Ongoing Support</h3>
+                                <p class="text-sm text-slate-500">Continuous collaboration, troubleshooting, and manufacturing optimization as your product scales.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology & Capabilities Section -->
+        <section id="technology" class="py-24 bg-slate-50 border-t border-slate-100">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                    <div class="max-w-2xl">
+                        <h2 data-aos="fade-up" class="text-3xl md:text-4xl font-semibold tracking-tight text-slate-900 mb-4">Advanced capabilities.</h2>
+                        <p data-aos="fade-up" data-aos-delay="100" class="text-base text-slate-500 leading-relaxed">Our facility is equipped with industry-leading analytical instruments to handle the most complex molecular and microbiological demands.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                    <!-- Tech Item -->
+                    <div data-aos="fade-up" data-aos-delay="0" class="p-6 bg-white border border-slate-200 rounded-xl hover:border-teal-200 transition-colors">
+                        <iconify-icon icon="solar:tuning-square-2-linear" class="text-teal-600 mb-4" width="28" style="stroke-width: 1.5;"></iconify-icon>
+                        <h3 class="text-sm font-semibold tracking-tight text-slate-900 mb-1">HPLC Analysis</h3>
+                        <p class="text-xs text-slate-500">High-performance separation.</p>
+                    </div>
+                    <!-- Tech Item -->
+                    <div data-aos="fade-up" data-aos-delay="60" class="p-6 bg-white border border-slate-200 rounded-xl hover:border-teal-200 transition-colors">
+                        <iconify-icon icon="solar:chart-square-linear" class="text-teal-600 mb-4" width="28" style="stroke-width: 1.5;"></iconify-icon>
+                        <h3 class="text-sm font-semibold tracking-tight text-slate-900 mb-1">Mass Spec</h3>
+                        <p class="text-xs text-slate-500">Precise molecular weighing.</p>
+                    </div>
+                    <!-- Tech Item -->
+                    <div data-aos="fade-up" data-aos-delay="120" class="p-6 bg-white border border-slate-200 rounded-xl hover:border-teal-200 transition-colors">
+                        <iconify-icon icon="solar:scanner-linear" class="text-teal-600 mb-4" width="28" style="stroke-width: 1.5;"></iconify-icon>
+                        <h3 class="text-sm font-semibold tracking-tight text-slate-900 mb-1">Spectroscopy</h3>
+                        <p class="text-xs text-slate-500">Light absorption analysis.</p>
+                    </div>
+                    <!-- Tech Item -->
+                    <div data-aos="fade-up" data-aos-delay="180" class="p-6 bg-white border border-slate-200 rounded-xl hover:border-teal-200 transition-colors">
+                        <iconify-icon icon="solar:drop-linear" class="text-teal-600 mb-4" width="28" style="stroke-width: 1.5;"></iconify-icon>
+                        <h3 class="text-sm font-semibold tracking-tight text-slate-900 mb-1">Dissolution</h3>
+                        <p class="text-xs text-slate-500">Release rate testing.</p>
+                    </div>
+                    <!-- Tech Item -->
+                    <div data-aos="fade-up" data-aos-delay="240" class="p-6 bg-white border border-slate-200 rounded-xl hover:border-teal-200 transition-colors">
+                        <iconify-icon icon="solar:virus-linear" class="text-teal-600 mb-4" width="28" style="stroke-width: 1.5;"></iconify-icon>
+                        <h3 class="text-sm font-semibold tracking-tight text-slate-900 mb-1">Microbiology</h3>
+                        <p class="text-xs text-slate-500">Sterility & pathogen checks.</p>
+                    </div>
+                    <!-- Tech Item -->
+                    <div data-aos="fade-up" data-aos-delay="300" class="p-6 bg-white border border-slate-200 rounded-xl hover:border-teal-200 transition-colors">
+                        <iconify-icon icon="solar:thermometer-linear" class="text-teal-600 mb-4" width="28" style="stroke-width: 1.5;"></iconify-icon>
+                        <h3 class="text-sm font-semibold tracking-tight text-slate-900 mb-1">Stability</h3>
+                        <p class="text-xs text-slate-500">Climate-controlled chambers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-24 bg-white border-t border-slate-100">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 data-aos="fade-up" class="text-3xl md:text-4xl font-semibold tracking-tight text-slate-900 mb-4">Partner success stories.</h2>
+                    <p data-aos="fade-up" data-aos-delay="100" class="text-base text-slate-500 leading-relaxed">Hear from industry leaders who trust ZeroKulabs with their most critical research and development projects.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Testimonial 1 -->
+                    <div data-aos="fade-up" data-aos-delay="0" class="p-8 rounded-2xl border border-slate-200 bg-slate-50/50 flex flex-col justify-between">
+                        <div>
+                            <div class="flex gap-1 text-teal-500 mb-6">
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                            </div>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-8">"ZeroKulabs exceeded our expectations. Their rigorous quality control and remarkably fast turnaround time were instrumental in advancing our latest compound to clinical trials ahead of schedule."</p>
+                        </div>
+                        <div>
+                            <div class="text-sm font-semibold text-slate-900">Dr. Elena Rostova</div>
+                            <div class="text-xs text-slate-500">CEO, NexaPharma</div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div data-aos="fade-up" data-aos-delay="100" class="p-8 rounded-2xl border border-slate-200 bg-slate-50/50 flex flex-col justify-between">
+                        <div>
+                            <div class="flex gap-1 text-teal-500 mb-6">
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                            </div>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-8">"As a startup, we needed an R&D partner who could provide not just testing, but true innovation and guidance. ZeroKulabs delivered on every front, functioning as an extension of our own team."</p>
+                        </div>
+                        <div>
+                            <div class="text-sm font-semibold text-slate-900">Marcus Chen</div>
+                            <div class="text-xs text-slate-500">Founder, BioNova Therapeutics</div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div data-aos="fade-up" data-aos-delay="200" class="p-8 rounded-2xl border border-slate-200 bg-slate-50/50 flex flex-col justify-between">
+                        <div>
+                            <div class="flex gap-1 text-teal-500 mb-6">
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                            </div>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-8">"The depth of scientific expertise and unwavering commitment to regulatory compliance at ZeroKulabs gives us absolute confidence in their data. They are our go-to lab for complex stability studies."</p>
+                        </div>
+                        <div>
+                            <div class="text-sm font-semibold text-slate-900">Sarah Jenkins</div>
+                            <div class="text-xs text-slate-500">Director of R&D, SynthMed</div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div data-aos="fade-up" data-aos-delay="300" class="p-8 rounded-2xl border border-slate-200 bg-slate-50/50 flex flex-col justify-between">
+                        <div>
+                            <div class="flex gap-1 text-teal-500 mb-6">
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-fall-bold" width="16"></iconify-icon>
+                            </div>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-8">"Their manufacturing support services are unparalleled. The seamless technology transfer and process validation they provided saved us countless hours and reduced our production risks significantly."</p>
+                        </div>
+                        <div>
+                            <div class="text-sm font-semibold text-slate-900">David Althaus</div>
+                            <div class="text-xs text-slate-500">VP Operations, OmniGen Mfg</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                    <div>
+                        <h2 data-aos="fade-up" class="text-3xl md:text-4xl font-semibold tracking-tight text-white mb-6">Initiate a research partnership.</h2>
+                        <p data-aos="fade-up" data-aos-delay="100" class="text-base text-slate-400 mb-10 leading-relaxed max-w-md">
+                            Contact our lead scientists and regulatory experts to discuss your pharmaceutical development needs. We adhere to strict confidentiality protocols.
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <iconify-icon icon="solar:map-point-linear" width="20" height="20" class="text-teal-400 mt-1" style="stroke-width: 1.5;"></iconify-icon>
+                                <div>
+                                    <h4 class="text-sm font-medium text-white mb-1">Laboratory Location</h4>
+                                    <p class="text-sm text-slate-400">1847 Biotech Boulevard<br>Suite 320<br>Boston, MA 02115, USA</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <iconify-icon icon="solar:phone-calling-linear" width="20" height="20" class="text-teal-400 mt-1" style="stroke-width: 1.5;"></iconify-icon>
+                                <div>
+                                    <h4 class="text-sm font-medium text-white mb-1">Direct Line</h4>
+                                    <p class="text-sm text-slate-400">+1 (617) 555-0142</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <iconify-icon icon="solar:letter-linear" width="20" height="20" class="text-teal-400 mt-1" style="stroke-width: 1.5;"></iconify-icon>
+                                <div>
+                                    <h4 class="text-sm font-medium text-white mb-1">Electronic Mail</h4>
+                                    <p class="text-sm text-slate-400">info@zerokulabs.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div data-aos="fade-left" data-aos-delay="150" class="bg-slate-800/50 backdrop-blur rounded-2xl p-8 border border-slate-700">
+                        <form class="space-y-4">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="space-y-1.5">
+                                    <label class="text-xs font-medium text-slate-300">First Name</label>
+                                    <input type="text" class="w-full bg-slate-900/50 border border-slate-700 rounded-md px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-teal-500 transition-colors" placeholder="Jane">
+                                </div>
+                                <div class="space-y-1.5">
+                                    <label class="text-xs font-medium text-slate-300">Last Name</label>
+                                    <input type="text" class="w-full bg-slate-900/50 border border-slate-700 rounded-md px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-teal-500 transition-colors" placeholder="Doe">
+                                </div>
+                            </div>
+                            <div class="space-y-1.5">
+                                <label class="text-xs font-medium text-slate-300">Corporate Email</label>
+                                <input type="email" class="w-full bg-slate-900/50 border border-slate-700 rounded-md px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-teal-500 transition-colors" placeholder="jane@company.com">
+                            </div>
+                            <div class="space-y-1.5">
+                                <label class="text-xs font-medium text-slate-300">Inquiry Details</label>
+                                <textarea rows="4" class="w-full bg-slate-900/50 border border-slate-700 rounded-md px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-teal-500 transition-colors resize-none" placeholder="Briefly describe your project or testing requirements..."></textarea>
+                            </div>
+                            <button type="button" class="w-full bg-white text-slate-900 text-sm font-medium px-6 py-3 rounded-md hover:bg-slate-100 transition-colors mt-2">
+                                Submit Inquiry
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800/50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-2">
+                    <div class="text-lg font-semibold tracking-tighter text-white flex items-center gap-2">
+                        <div class="w-5 h-5 rounded bg-teal-600 flex items-center justify-center text-white text-[10px]">ZK</div>
+                        ZeroKulabs
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-6 text-sm">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition-colors">Regulatory Status</a>
+                </div>
+                
+                <div class="flex items-center gap-4">
+                    <a href="#" class="text-slate-500 hover:text-white transition-colors">
+                        <iconify-icon icon="solar:link-circle-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                    </a>
+                    <a href="#" class="text-slate-500 hover:text-white transition-colors">
+                        <iconify-icon icon="solar:hashtag-square-linear" width="20" height="20" style="stroke-width: 1.5;"></iconify-icon>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-slate-800/50 text-xs text-center">
+                &copy; 2024 ZeroKulabs Pharmaceutical Research. All rights reserved. Precision science for a healthier tomorrow.
+            </div>
+        </div>
+    </footer>
+    <script src="chatbot.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 600, easing: 'ease-out-cubic', once: true, offset: 60 });
+    </script>
+</body>
+</html>
